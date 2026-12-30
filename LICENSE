@@ -1,0 +1,32 @@
+Copyright (c) 2026 Eduardo Sousa. Todos os direitos reservados.
+
+Este repositório está disponível apenas para consulta. Ele não tem licença de
+código aberto.
+
+Sem autorização prévia e por escrito do autor, não é permitido:
+
+- copiar ou reutilizar o código, os textos, o visual ou as imagens, no todo ou
+  em parte;
+- modificar o projeto ou criar trabalhos derivados;
+- publicar, distribuir, vender ou usar este material em outro site ou produto.
+
+A visualização e a cópia (fork) dentro do GitHub seguem os Termos de Serviço da
+plataforma e não concedem nenhum outro direito de uso.
+
+Componentes de terceiros mantêm as próprias licenças e não são cobertos por este
+aviso:
+
+- Three.js (vendor/three.min.js): licença MIT, em vendor/three.LICENSE.txt
+- Simple Icons (icones.js): CC0 1.0. As marcas pertencem aos seus titulares.
+
+Telas e marcas de projetos feitos em equipe ou para terceiros pertencem aos seus
+respectivos titulares.
+
+Pedidos de autorização: eduardosousapereira157@gmail.com
+
+---
+
+Copyright (c) 2026 Eduardo Sousa. All rights reserved.
+This repository is available for viewing only. Copying, reusing, modifying or
+redistributing it, in whole or in part, is not permitted without the author's
+prior written permission. Third-party components keep their own licenses.

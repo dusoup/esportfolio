@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Eduardo Sousa Portfólio Profissional</title>
+<meta name="claude:search" content="Portfólio profissional de Eduardo Sousa, especialista em tecnologia da informação, redes de fibra óptica e desenvolvimento de sistemas. Abre com uma cidade 3D ao entardecer com postes, cordoalha, CEO, CTO e data center, e permite passear pela rede. Tem projetos detalhados, modelos 3D de equipamentos, tecnologias em ícones e demonstrações de IA.">
+<meta name="description" content="Eduardo Sousa: especialista em tecnologia da informação, redes de fibra óptica e desenvolvimento de sistemas.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&family=Outfit:wght@500..700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script>try{const t=localStorage.getItem('tema');if(t)document.documentElement.dataset.theme=t}catch{}</script>
+</head>
+<body>
+<a class="pular" href="#projetos">Ir para os projetos</a>
+
+<header class="topo">
+  <div class="wrap">
+    <a class="marca" href="#inicio">Eduardo Sousa</a>
+    <nav aria-label="Seções">
+      <a href="#projetos">Projetos</a>
+      <a href="#dominio">Domínio técnico</a>
+      <a href="#ia">IA no dia a dia</a>
+      <a href="#produtos">Soluções</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <button id="abrir-busca" type="button" aria-label="Buscar no portfólio" title="Buscar (Ctrl K)"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg></button>
+    <button id="tema" type="button" aria-label="Alternar tema claro e escuro" title="Alternar tema"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="hero">
+  <canvas id="cidade" role="img" aria-label="Cidade 3D ao entardecer, com casas, postes, cordoalha, fibra óptica, caixas de emenda e um data center"></canvas>
+  <div class="wrap">
+    <div class="fala">
+      <h1>Eduardo Sousa, especialista em tecnologia da informação</h1>
+      <p>Projeto redes de fibra óptica e desenvolvo os sistemas que organizam, automatizam e dão inteligência a esse trabalho.</p>
+      <p class="acoes"><a class="btn cheio" href="#projetos">Conhecer projetos</a><a class="btn" href="#contato">Falar comigo</a></p>
+    </div>
+    <div class="cartao-rede" id="cartao-rede" aria-live="polite" hidden></div>
+    <div class="passeio">
+      <p id="passeio-rotulo">Passeie pela rede, do data center até a casa</p>
+      <div class="paradas" id="paradas" role="group" aria-labelledby="passeio-rotulo"></div>
+    </div>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <h2>Projetos que resolvem problemas reais</h2>
+    <p class="intro">Sistemas, automações e produtos digitais que nasceram de problemas concretos. As telas usam dados fictícios.</p>
+    <div id="destaques"></div>
+    <div class="grade" id="grade"></div>
+  </div>
+</section>
+
+<section id="dominio" class="noite">
+  <div class="wrap">
+    <h2>Da fibra ao computador, conheço o caminho inteiro</h2>
+    <div class="abas" role="tablist" aria-label="Áreas técnicas" id="abas-modelo"></div>
+    <div class="bancada" id="bancada" role="tabpanel">
+      <div class="palco"><canvas id="modelo" role="img" aria-label="Modelo 3D do equipamento"></canvas><p>Arraste para girar</p></div>
+      <div id="modelo-texto"></div>
+    </div>
+  </div>
+</section>
+
+<section id="tecnologias">
+  <div class="wrap">
+    <h2>Tecnologias que uso</h2>
+    <p class="intro">Passe o mouse sobre um ícone, ou toque nele, para saber o que é.</p>
+    <div id="tec"></div>
+  </div>
+</section>
+
+<section id="ia" class="suave">
+  <div class="wrap">
+    <h2>Como a IA ajuda no dia a dia</h2>
+    <p class="intro">Dois exemplos simples para experimentar. Tudo acontece no seu navegador e nada do que você digita é enviado.</p>
+
+    <article class="demo">
+      <h3>A mensagem certa chega ao setor certo</h3>
+      <p class="intro">Imagine um provedor que recebe centenas de mensagens por dia. Em vez de alguém ler e encaminhar uma por uma, a IA entende o assunto e indica quem deve atender.</p>
+      <div class="fluxo">
+        <div class="passo">
+          <h4>1. O cliente escreve</h4>
+          <div class="exemplos" id="exemplos"></div>
+          <label for="mensagem">Ou escreva a sua</label>
+          <textarea id="mensagem" rows="3" maxlength="300"></textarea>
+        </div>
+        <div class="passo">
+          <h4>2. A IA entende</h4>
+          <div id="entendeu" aria-live="polite"></div>
+        </div>
+        <div class="passo">
+          <h4>3. O setor recebe</h4>
+          <div class="setores" id="setores"></div>
+        </div>
+      </div>
+      <p class="nota">Um modelo de aprendizado de máquina pequeno, treinado nesta página com frases de exemplo. A urgência é definida por regras.</p>
+    </article>
+
+    <article class="demo">
+      <h3>O contrato vira informação organizada</h3>
+      <p class="intro">Contratos longos escondem dados importantes. O leitor encontra cada um e avisa o que está faltando. Toque em um resultado para ver de onde ele saiu.</p>
+      <div class="duas">
+        <div>
+          <label for="contrato-texto">Contrato fictício, pode editar</label>
+          <textarea id="contrato-texto" rows="13"></textarea>
+          <p class="acoes"><button class="btn" type="button" id="contrato-a">Contrato completo</button><button class="btn" type="button" id="contrato-b">Com dados faltando</button></p>
+        </div>
+        <div class="saida"><p id="contrato-resumo" aria-live="polite"></p><div id="contrato-campos" class="campos"></div></div>
+      </div>
+      <p class="nota">Nesta demonstração, a leitura é feita por regras.</p>
+    </article>
+  </div>
+</section>
+
+<section id="produtos">
+  <div class="wrap">
+    <h2>Soluções que posso desenvolver para sua empresa</h2>
+    <p class="intro">Propostas para provedores e equipes técnicas que querem trocar planilhas soltas por processos claros.</p>
+    <div id="lista-produtos"></div>
+    <article class="demo calc">
+      <h3>Ferramenta aberta: o sinal chega na casa do cliente?</h3>
+      <p class="intro">Ajuste a rede e veja quanto de sinal óptico sobra no final do caminho.</p>
+      <div class="duas">
+        <form id="optica-form" class="controles">
+          <label for="o-pot">Potência da OLT <output id="v-pot"></output></label><input id="o-pot" type="range" min="1.5" max="7" step="0.5" value="3">
+          <label for="o-km">Distância <output id="v-km"></output></label><input id="o-km" type="range" min="0.5" max="20" step="0.5" value="8">
+          <div class="par"><div><label for="o-s1">Splitter na CEO</label><select id="o-s1"></select></div><div><label for="o-s2">Splitter na CTO</label><select id="o-s2"></select></div></div>
+          <label for="o-fus">Fusões <output id="v-fus"></output></label><input id="o-fus" type="range" min="0" max="20" value="6">
+          <label for="o-con">Conectores <output id="v-con"></output></label><input id="o-con" type="range" min="0" max="8" value="4">
+        </form>
+        <div class="saida" aria-live="polite">
+          <p class="grande" id="o-rx"></p>
+          <p id="o-veredito"></p>
+          <div class="regua" aria-hidden="true"><i></i><b id="o-ponteiro"></b><span style="left:12%">−27</span><span style="left:88%">−8</span></div>
+          <div id="o-perdas" class="barras"></div>
+        </div>
+      </div>
+      <p class="nota">Estimativa com valores típicos: 0,35 dB/km, 0,1 dB por fusão, 0,5 dB por conector e recepção entre −27 e −8 dBm (GPON classe B+). Confirme com a ficha dos equipamentos e medição em campo.</p>
+    </article>
+  </div>
+</section>
+
+<section id="sobre" class="suave">
+  <div class="wrap sobre">
+    <div class="texto">
+      <h2>Entendo a rede, a máquina e o código</h2>
+      <p>Sou especialista em tecnologia da informação, com conhecimentos em redes, informática, computadores e diversos modelos de roteadores. Atuo como assistente de projetos FTTH, planejando e analisando redes ópticas que levam conexão a novas cidades e clientes.</p>
+      <p>Essa vivência técnica guia o software que desenvolvo. Antes de escrever código, entendo o processo, as pessoas envolvidas e o que não pode falhar. Uso IA como parceira de desenvolvimento, com regras escritas, testes e revisão minha em cada etapa.</p>
+      <p>Curso graduação na área de Computação e direciono minha carreira para backend, automação, integração de APIs e infraestrutura.</p>
+    </div>
+    <div>
+      <h3>Atuação em projetos FTTH</h3>
+      <ul>
+        <li>Projetos de expansão, adequação e melhoria de redes</li>
+        <li>Viabilidade técnica para novos clientes e localidades</li>
+        <li>Dimensionamento de cabos, caixas de emenda, CTOs e splitters</li>
+        <li>Análise de ocupação e capacidade</li>
+        <li>Quantitativos, custos e comparação de fornecedores</li>
+        <li>Documentação e justificativas técnicas</li>
+      </ul>
+      <h3>O que trago para a equipe</h3>
+      <ul>
+        <li>Visão do sistema inteiro, da infraestrutura à tela</li>
+        <li>Análise de problemas e proposta de solução</li>
+        <li>Autonomia para investigar, desenvolver e entregar</li>
+        <li>Aprendizado constante de novas tecnologias</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contato" class="noite">
+  <div class="wrap">
+    <h2>Vamos construir algo juntos?</h2>
+    <p class="intro">Conte o desafio da sua empresa ou equipe. Respondo por e-mail ou LinkedIn.</p>
+    <p class="email">eduardosousapereira157@gmail.com</p>
+    <p class="acoes"><button class="btn cheio" id="copiar" type="button">Copiar e-mail</button><a class="btn" href="mailto:eduardosousapereira157@gmail.com">Escrever e-mail</a><a class="btn" href="https://www.linkedin.com/in/eduardo-sousa-1009a220b/" target="_blank" rel="noopener">LinkedIn</a><a class="btn" href="https://github.com/dusoup" target="_blank" rel="noopener">GitHub</a></p>
+  </div>
+</section>
+</main>
+<footer class="noite"><div class="wrap">© 2026 Eduardo Sousa. Todos os direitos reservados. Não é permitido copiar, modificar ou reutilizar este site sem autorização.</div></footer>
+
+<dialog id="detalhe" aria-labelledby="d-nome"><button class="fechar" type="button" aria-label="Fechar">×</button><div id="d-corpo"></div></dialog>
+<dialog id="busca" aria-label="Buscar no portfólio"><input id="busca-campo" type="search" placeholder="Projeto, tecnologia ou assunto" aria-label="Buscar" autocomplete="off"><div id="busca-lista"></div></dialog>
+<div id="dica" role="tooltip" hidden></div>
+<script src="icones.js"></script>
+<script src="dados.js"></script>
+<script src="script.js"></script>
+<script type="module" src="cena.js"></script>
+</body>
+</html>
